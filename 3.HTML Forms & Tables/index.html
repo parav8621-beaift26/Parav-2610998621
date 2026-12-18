@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact us and explore our latest products.">
+
+    <meta name="keywords"
+          content="contact form, products, HTML, shopping">
+
+    <meta name="author" content="My Website">
+
+    <title>Contact Us & Product Listing</title>
+
+    <!-- Favicon -->
+    <link rel="icon"
+          href="https://www.google.com/favicon.ico"
+          type="image/x-icon">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        form {
+            background: white;
+            width: 50%;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: separate;
+            border-spacing: 8px;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #333;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Our Website</h1>
+
+    <!-- Contact Form -->
+    <h2>Contact Form</h2>
+
+    <form action="#" method="post">
+
+        <label>Full Name:</label><br>
+        <input type="text"
+               name="fullname"
+               placeholder="Enter your name"
+               required>
+
+        <br>
+
+        <label>Email Address:</label><br>
+        <input type="email"
+               name="email"
+               placeholder="Enter your email"
+               required>
+
+        <br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel"
+               name="phone"
+               placeholder="Enter phone number">
+
+        <br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male">
+        Male
+
+        <input type="radio" name="gender" value="female">
+        Female
+
+        <input type="radio" name="gender" value="other">
+        Other
+
+        <br><br>
+
+        <label>Interests:</label><br>
+        <input type="checkbox" name="interest" value="coding">
+        Coding
+
+        <input type="checkbox" name="interest" value="design">
+        Designing
+
+        <input type="checkbox" name="interest" value="business">
+        Business
+
+        <br><br>
+
+        <label>Select Your Country:</label><br>
+        <select name="country">
+            <option value="">Select Country</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="canada">Canada</option>
+        </select>
+
+        <br>
+
+        <label>Your Message:</label><br>
+        <textarea name="message"
+                  rows="5"
+                  placeholder="Write your message here">
+        </textarea>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <!-- Product Listing Table -->
+    <h2>Product Listing</h2>
+
+    <table>
+        <tr>
+            <th>Product ID</th>
+            <th>Product Name</th>
+            <th>Category</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Laptop</td>
+            <td>Electronics</td>
+            <td>₹50,000</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Smartphone</td>
+            <td>Electronics</td>
+            <td>₹20,000</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Headphones</td>
+            <td>Accessories</td>
+            <td>₹2,000</td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Keyboard</td>
+            <td>Accessories</td>
+            <td>₹1,500</td>
+        </tr>
+    </table>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
